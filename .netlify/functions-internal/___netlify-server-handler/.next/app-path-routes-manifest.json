@@ -1,0 +1,21 @@
+{
+  "/_not-found/page": "/_not-found",
+  "/favicon.ico/route": "/favicon.ico",
+  "/(public)/cart/page": "/cart",
+  "/(public)/create-store/page": "/create-store",
+  "/(public)/page": "/",
+  "/(public)/orders/page": "/orders",
+  "/(public)/loading/page": "/loading",
+  "/(public)/shop/page": "/shop",
+  "/(public)/pricing/page": "/pricing",
+  "/(public)/product/[productId]/page": "/product/[productId]",
+  "/(public)/shop/[username]/page": "/shop/[username]",
+  "/admin/approve/page": "/admin/approve",
+  "/admin/page": "/admin",
+  "/admin/coupons/page": "/admin/coupons",
+  "/admin/stores/page": "/admin/stores",
+  "/store/manage-product/page": "/store/manage-product",
+  "/store/page": "/store",
+  "/store/add-product/page": "/store/add-product",
+  "/store/orders/page": "/store/orders"
+}
